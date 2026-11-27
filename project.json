@@ -1,0 +1,24 @@
+{
+  "imageUrl": "https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png",
+    "https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png",
+    "https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png",
+    "https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png",
+    "https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png"
+  ],
+  "locales": {
+    "en": {
+      "name": "OGSR\n Gunslinger Addon",
+      "description": "OGSR:GA is a continuation of the development of OGSR Mod / OGSE 0.6.9.3."
+    },
+    "ru": {
+      "name": "OGSR\n Gunslinger Addon",
+      "description": "OGSR:GA - это дальнейшее развитие OGSR Mod/OGSE 0.6.9.3"
+    },
+    "uk": {
+      "name": "OGSR\n Gunslinger Addon",
+      "description": "OGSR:GA — це подальший розвиток OGSR Mod / OGSE 0.6.9.3."
+    }
+  }
+}
