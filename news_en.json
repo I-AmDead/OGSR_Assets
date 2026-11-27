@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "category": "Update",
+      "title": "Major OGSR Update: Graphics, Interface and Fixes",
+      "summary": "Shaders and the text engine have been updated; new animations, sounds and interface options have been added. Many bugs have also been fixed.",
+      "content": "• Summary of changes in the 11.12.2023 update:\n• GRAPHICS AND ENGINE\n• Adapted SCREEN SPACE SHADERS Addon v18.1, ENHANCED SHADERS (PBR) and Enhanced Color Grading v1.10.\n• Added Doenitz’s GTAO shader.\n• Added asynchronous rain, grass and sun calculations, visual caching to reduce stuttering near large groups of objects, and ui_shader caching to speed up the interface.\n• Reworked the NPC sound loading mechanism.\n• Updated the font system and text parser in the engine for proper UTF-8 support. Mod files were converted to UTF-8, and the font was replaced with Stratum2 Bold.\n• Added an inverse kinematics optimization from Anomaly.\n• ANIMATIONS AND SOUNDS\n• Added a PK machine gun animation and an item pickup animation.\n• Added first-person protagonist death (g_first_person_death command).\n• Added exoskeleton servo sounds and footsteps in the rain.\n• Replaced some inventory sounds with sounds from Dark Signal UI Sounds Addon.\n• Added many new loading screens; their text was moved to localization and translated into English.\n• INTERFACE AND GAMEPLAY\n• Moved the currency name to ui_st_money_descr for easier localization.\n• HUD hide and show keys are now configurable in the options (NUM+/NUM- by default).\n• Hiding the HUD now hides all interface elements, including the news window and cursor, making screenshots easier to take.\n• Fixed particle freezes when particles got stuck on a vehicle in the bushes.\n• Fixed physics bugs: physical objects should no longer move on their own in some cases.\n• Fixed water lightmaps in Dark Valley and the Dump, as well as numerous PDA interface issues.\n• Replaced the Brain Scorcher password with a numeric code.\n• Reduced suit wear from bullet hits and some types of Zombies.\n• Adjusted weapon wear settings.\n• Doubled the radius used to check whether dynamite was brought to Rookie Village.\n• Fixed the Kuznetsov crate quest, squad weapon selector and NPCs, GPS marker script, biomodule textures, and many other issues.\n• Moved the Wild Territory–Yantar transition farther away from the area where artifacts can be collected.\n• The BTR upgrade can now be purchased separately from the military trader.\n• Kruglov’s surviving Ecologists will go to Yantar with him.\n• An emission can now remove anomalies in the tunnel on the Cordon after the first time you pass through it.\n• Removed autodoc sounds after each save load when it is enabled.\n• Fixed teleport bugs at ChNPP-2 and many other minor issues.",
+      "imageUrl": "",
+      "url": ""
+    },
+    {
+      "category": "Update",
+      "title": "New Renderer and Improved Graphics",
+      "summary": "The rendering engine has been updated with DLSS, FSR2, D3D11 deferred contexts and shader improvements. Sights and the thermal imager have also been updated.",
+      "content": "• Summary of changes in the 22.05.2025 update:\n• UPDATED ENGINE AND RENDERER\n• Added support for NVIDIA DLSS (DLAA) and AMD FSR2 upscaling.\n• Added multithreading (D3D11 Deferred Contexts and asynchronous calculations).\n• Reworked many rendering components.\n• Improved SSS22 Parallax, SSS22 Bloom and SSS22 Grass.\n• GRAPHICS AND SIGHTS\n• Brought back the thermal imager, now working in a new way like night vision.\n• Added 3DSS sights and a new DOF effect while aiming.\n• As before, 3D sights are enabled in gameplay settings. 3D sight image upscaling quality can be adjusted in graphics settings.\n• Night vision and thermal imaging modes are available for some sights (PN-23 and Gauss sight). Switch modes with the night vision key.\n• Reconfigured aiming points for all weapons.\n• Added rs_vis_distance, r__geometry_lod, r__dyn_opt_dist, r2_mask and r_lens_flare options to graphics settings.\n• Integrated OGSR_Hellblau_Text_Fixes.\n• SYSTEM REQUIREMENTS\n• Graphics card supporting DXGI 1.5 or later.\n• Windows 10 version 1803 or later.",
+      "imageUrl": "",
+      "url": ""
+    },
+    {
+      "category": "Update",
+      "title": "OGSR Update — 24.04.2026",
+      "summary": "The engine has been updated, renderer and shader performance improved, AK models fixed, and the grenade explosion sound replaced.",
+      "content": "• Summary of changes on 24.04.2026:\n• Updated the engine to the latest version.\n• Improved renderer and shader performance.\n• Reworked the volumetric lighting shader.\n• Fixed laser bone issues on several AK models.\n• Replaced the grenade explosion sound with a less irritating one.\n• And many other changes.",
+      "imageUrl": "",
+      "url": ""
+    }
+  ]
+}
