@@ -3,7 +3,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png" alt="Обложка OGSR: GUNSLINGER Addon" style="width: 100%; max-width: 760px;"></p>
 
 ::: buttons
-[Discord OGSR](https://discord.gg/Q6QDxbNcfR) [Тема на AP-PRO](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/)
+[Discord OGSR](https://discord.gg/Q6QDxbNcfR)
 :::
 
 ---
