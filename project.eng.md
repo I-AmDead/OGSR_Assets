@@ -15,7 +15,7 @@
 **OGSR: GUNSLINGER Addon** continues the development of OGSR Mod. It brings weapons and animations from GUNSLINGER Mod into the game, reworks the interface, and adds animated item use. Updated textures and sounds, together with an autumn preset, give the Zone a new atmosphere.
 
 > [!TIP]
-> This is a standalone mod. You do not need a separate copy of the original game to install it.
+> For your first launch, see **Installation and launch**.
 
 <details>
 <summary>What changed</summary>
