@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary>Screenshots · 5</summary>
+<summary>Screenshots</summary>
 
 <p align="center"><img src="screenshots/1.png" alt="Screenshot 1"></p>
 <p align="center"><img src="screenshots/2.png" alt="Screenshot 2"></p>

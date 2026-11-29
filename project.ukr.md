@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary>Скріншоти · 5</summary>
+<summary>Скріншоти</summary>
 
 <p align="center"><img src="screenshots/1.png" alt="Скріншот 1"></p>
 <p align="center"><img src="screenshots/2.png" alt="Скріншот 2"></p>
