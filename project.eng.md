@@ -26,8 +26,6 @@
 - Emissions cause interference on detector and PDA screens and disable some electronics.
 - The interface, graphics settings, and sounds have been updated. Thirst and separate quick-save slots have been added.
 
-[Full change list on AP-PRO](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
-
 </details>
 
 <details>
@@ -49,11 +47,11 @@
 <details>
 <summary>Screenshots</summary>
 
-<p align="center"><img src="screenshots/1.png" alt="Screenshot 1"></p>
-<p align="center"><img src="screenshots/2.png" alt="Screenshot 2"></p>
-<p align="center"><img src="screenshots/3.png" alt="Screenshot 3"></p>
-<p align="center"><img src="screenshots/4.png" alt="Screenshot 4"></p>
-<p align="center"><img src="screenshots/5.png" alt="Screenshot 5"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png" alt="Screenshot 1"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png" alt="Screenshot 2"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png" alt="Screenshot 3"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png" alt="Screenshot 4"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png" alt="Screenshot 5"></p>
 
 </details>
 
@@ -64,6 +62,6 @@
 - **I am dead** — GUNSLINGER adaptation and interface rework.
 - **laucer** — animated item-use script.
 
-Thanks to the authors of the mods used, the development team, and the testers. [Full contributor and asset credits](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
+Thanks to the authors of the mods used, the development team, and the testers.
 
 </details>

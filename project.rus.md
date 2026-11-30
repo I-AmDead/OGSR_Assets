@@ -26,8 +26,6 @@
 - Во время Выброса на экранах детекторов и КПК появляются помехи, а часть электроники отключается.
 - Обновлены интерфейс, графические настройки и звуки. Добавлены жажда и отдельные слоты быстрых сохранений.
 
-[Полный список изменений на AP-PRO](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
-
 </details>
 
 <details>
@@ -49,15 +47,11 @@
 <details>
 <summary>Скриншоты</summary>
 
-<p align="center"><img src="screenshots/1.png" alt="Скриншот 1"></p>
-
-<p align="center"><img src="screenshots/2.png" alt="Скриншот 2"></p>
-
-<p align="center"><img src="screenshots/3.png" alt="Скриншот 3"></p>
-
-<p align="center"><img src="screenshots/4.png" alt="Скриншот 4"></p>
-
-<p align="center"><img src="screenshots/5.png" alt="Скриншот 5"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png" alt="Скриншот 1"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png" alt="Скриншот 2"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png" alt="Скриншот 3"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png" alt="Скриншот 4"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png" alt="Скриншот 5"></p>
 
 </details>
 
@@ -68,6 +62,6 @@
 - **I am dead** — адаптация GUNSLINGER и переработка интерфейса.
 - **laucer** — скрипт анимированного использования предметов.
 
-Спасибо авторам использованных модификаций, участникам разработки и тестировщикам. [Полный список участников и использованных работ](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
+Спасибо авторам использованных модификаций, участникам разработки и тестировщикам.
 
 </details>

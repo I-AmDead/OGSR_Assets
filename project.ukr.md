@@ -26,8 +26,6 @@
 - Під час Викиду на екранах детекторів і КПК з’являються перешкоди, а частина електроніки вимикається.
 - Оновлено інтерфейс, графічні налаштування й звуки. Додано спрагу та окремі слоти швидких збережень.
 
-[Повний список змін на AP-PRO](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
-
 </details>
 
 <details>
@@ -49,11 +47,11 @@
 <details>
 <summary>Скріншоти</summary>
 
-<p align="center"><img src="screenshots/1.png" alt="Скріншот 1"></p>
-<p align="center"><img src="screenshots/2.png" alt="Скріншот 2"></p>
-<p align="center"><img src="screenshots/3.png" alt="Скріншот 3"></p>
-<p align="center"><img src="screenshots/4.png" alt="Скріншот 4"></p>
-<p align="center"><img src="screenshots/5.png" alt="Скріншот 5"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png" alt="Скріншот 1"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png" alt="Скріншот 2"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png" alt="Скріншот 3"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png" alt="Скріншот 4"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png" alt="Скріншот 5"></p>
 
 </details>
 
@@ -64,6 +62,6 @@
 - **I am dead** — адаптація GUNSLINGER і переробка інтерфейсу.
 - **laucer** — скрипт анімованого використання предметів.
 
-Дякуємо авторам використаних модифікацій, учасникам розробки й тестувальникам. [Повний список учасників і використаних робіт](https://ap-pro.ru/forums/topic/3463-ogsr-gunslinger-addon/).
+Дякуємо авторам використаних модифікацій, учасникам розробки й тестувальникам.
 
 </details>
