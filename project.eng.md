@@ -1,12 +1,26 @@
-# OGSR: GUNSLINGER Addon {.text-center}
+::: project-name
+OGSR: GUNSLINGER Addon
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png" alt="OGSR: GUNSLINGER Addon cover" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Card](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png)
+:::
+
+::: cover
+![Cover](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png)
+:::
+
+::: screenshots
+![Screenshot 1](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png)
+![Screenshot 2](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png)
+![Screenshot 3](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png)
+![Screenshot 4](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png)
+![Screenshot 5](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [OGSR Discord](https://discord.gg/Q6QDxbNcfR)
 :::
-
----
 
 <span style="color: #f0a25b;">**Engine**</span> · OGSR Engine  
 <span style="color: #f0a25b;">**Based on**</span> · OGSR Mod / OGSE 0.6.9.3  
@@ -41,17 +55,6 @@
 <summary>Download links</summary>
 
 - **OGSR Store** — click **Download** at the bottom of the card.
-
-</details>
-
-<details>
-<summary>Screenshots</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png" alt="Screenshot 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png" alt="Screenshot 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png" alt="Screenshot 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png" alt="Screenshot 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png" alt="Screenshot 5"></p>
 
 </details>
 

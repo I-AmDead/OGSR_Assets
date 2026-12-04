@@ -1,12 +1,26 @@
-# OGSR: GUNSLINGER Addon {.text-center}
+::: project-name
+OGSR: GUNSLINGER Addon
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png" alt="Обкладинка OGSR: GUNSLINGER Addon" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Картка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png)
+:::
+
+::: cover
+![Обкладинка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/OGSR_GA.png)
+:::
+
+::: screenshots
+![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png)
+![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png)
+![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png)
+![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png)
+![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [Discord OGSR](https://discord.gg/Q6QDxbNcfR)
 :::
-
----
 
 <span style="color: #f0a25b;">**Рушій**</span> · OGSR Engine  
 <span style="color: #f0a25b;">**Основа**</span> · OGSR Mod / OGSE 0.6.9.3  
@@ -41,17 +55,6 @@
 <summary>Посилання для завантаження</summary>
 
 - **OGSR Store** — кнопка **Завантажити** внизу картки.
-
-</details>
-
-<details>
-<summary>Скріншоти</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/1.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/2.png" alt="Скріншот 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/3.png" alt="Скріншот 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/4.png" alt="Скріншот 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/OGSR_Assets/main/screenshots/5.png" alt="Скріншот 5"></p>
 
 </details>
 
